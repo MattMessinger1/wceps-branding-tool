@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "autoevals": "^0.0.132",
-    "braintrust": "^3.9.0",
+    "braintrust": "^3.44.0",
     "html-to-image": "^1.11.13",
     "jspdf": "^4.2.1",
     "next": "latest",
